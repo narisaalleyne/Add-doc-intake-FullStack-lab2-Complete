@@ -1,0 +1,41 @@
+[
+  {
+    "id": "7f2ac7d8-deef-4a85-9c96-88568107550f",
+    "clientRef": "CLI-9763",
+    "docType": "ID_PROOF",
+    "filename": "lab2.txt",
+    "contentType": "text/plain",
+    "sizeBytes": 10,
+    "checksum": "b66f57ceae563239f04cd7fbacc5bef9ea2a3b9a087ce446f2507839fdf93495",
+    "status": "REJECTED",
+    "reason": "no longer in use",
+    "createdAt": "2026-02-07T01:57:18.546Z",
+    "updatedAt": "2026-02-07T02:34:05.774Z"
+  },
+  {
+    "id": "40552d47-f013-4441-9195-b2d91e0c1a3f",
+    "clientRef": "CLI-1086",
+    "docType": "ID_PROOF",
+    "filename": "test.txt",
+    "contentType": "text/plain",
+    "sizeBytes": 22,
+    "checksum": "e51aa67513d29e7a132ed06c8161f7d06ed6c7d4355e79e7f31bf696d69c172e",
+    "status": "REJECTED",
+    "reason": "no longer in use",
+    "createdAt": "2026-02-07T02:15:15.891Z",
+    "updatedAt": "2026-02-07T02:26:44.879Z"
+  },
+  {
+    "id": "52bca1dc-bca3-4bd2-9fea-1b2746863432",
+    "clientRef": "CLI-5609",
+    "docType": "ID_PROOF",
+    "filename": "test.txt",
+    "contentType": "text/plain",
+    "sizeBytes": 4,
+    "checksum": "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08",
+    "status": "VALIDATED",
+    "reason": null,
+    "createdAt": "2026-02-07T02:29:31.771Z",
+    "updatedAt": "2026-02-07T02:29:31.771Z"
+  }
+]
